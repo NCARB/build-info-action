@@ -11,7 +11,7 @@ outputs:
 runs:
   using: "composite"
   steps:
-    - uses: rlespinasse/github-slug-action@v4
+    - uses: rlespinasse/github-slug-action@v5
       with:
         short-length: 8
     - name: Get Time
